@@ -9,7 +9,7 @@ FRequest is quite easy to build if you use QtCreator. Follow the steps bellow.
 * MinGW or Clang C++ compiler (usually bundled with Qt above)
 
 ## Steps for building
-FRequests depends on two repositories, so you need to clone these first with GIT:
+FRequests depends on two repositories, so you need to clone these first with git:
 
 1. https://github.com/fabiobento512/CommonLibs - clone to a **CommonLibs** folder.
 
