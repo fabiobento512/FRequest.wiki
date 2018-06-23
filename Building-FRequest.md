@@ -32,3 +32,21 @@ The final structure should be the following:
 </pre>
 
 After that open Root Dir/FRequest/FRequest.pro with QtCreator. Just click in build and it should compile without any problem.
+
+## Specific OS instructions to create a distributable version
+
+### Windows (minGW)
+
+Run the following command on the FRequest executable folder:
+
+`windeployqt.exe FRequest.exe --release --no-translations`
+
+Then you also need to copy (or override) the following dlls from the minGW bin folder to FRequest folder:
+* libgcc_s_dw2-1.dll
+* libstdc++-6.dll
+* libwinpthread-1.dll
+
+You also need to have a copy of the following SSL dlls (for the https connections) on the FRequest:
+
+* libeay32.dll
+* ssleay32.dll
