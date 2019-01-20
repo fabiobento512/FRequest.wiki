@@ -56,3 +56,11 @@ You also need to have a copy of the following SSL dlls (for the https connection
 Run the following command on the FRequest app folder:
 
 `macdeployqt FRequest.app`
+
+### Linux (Ubuntu)
+
+We use [linuxdeployqt](https://github.com/probonopd/linuxdeployqt) for the deployment in linux, so you need to download it first.
+
+After that copy the FRequest executable to the "LinuxAppImageDeployment" folder and run the following command:
+
+`./linuxdeployqt-5-x86_64.AppImage FRequest -no-translations -appimage`
