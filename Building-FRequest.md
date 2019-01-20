@@ -50,3 +50,9 @@ You also need to have a copy of the following SSL dlls (for the https connection
 
 * libeay32.dll
 * ssleay32.dll
+
+### macOS
+
+Run the following command on the FRequest app folder:
+
+`macdeployqt FRequest.app`
