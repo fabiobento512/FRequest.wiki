@@ -63,4 +63,4 @@ We use [linuxdeployqt](https://github.com/probonopd/linuxdeployqt) for the deplo
 
 After that copy the FRequest executable to the "LinuxAppImageDeployment" folder and run the following command:
 
-`./linuxdeployqt-5-x86_64.AppImage FRequest -no-translations -appimage`
+`./linuxdeployqt-5-x86_64.AppImage frequest.desktop -no-translations -appimage`
