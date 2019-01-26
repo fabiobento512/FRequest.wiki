@@ -6,7 +6,7 @@ FRequest is quite easy to build if you use QtCreator. Follow the steps bellow.
 * Qt 5.10.0 or above ([download here](https://www.qt.io/download-open-source/) the community edition)
 * Qt Creator 4.5.0 or above (usually bundled with Qt above)
 * A git client
-* MinGW or Clang C++ compiler (usually bundled with Qt above)
+* MinGW (for windows), Clang (for macOS) or GCC (for Linux) C++ compiler (usually bundled with Qt above)
 
 ## Steps for building
 FRequests depends on two repositories, so you need to clone these first with git:
